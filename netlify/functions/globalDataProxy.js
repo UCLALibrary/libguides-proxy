@@ -16,13 +16,11 @@ export default async (request) => {
   const globalLibraryAlertBannerApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33325708&map_id=39190263&content_only=0&include_jquery=1&config_id=1729804564421';
   const globalLibraryAlertDismissableBoxApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33464938&map_id=39354139&content_only=0&include_jquery=1&config_id=1729804592797';
 
-
   const CORS_HEADERS = {
     'Access-Control-Allow-Origin': '*', // Allows all origins (you can restrict this to specific domains)
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type'
   };
-
 
   try {
     // Fetch data from external API
