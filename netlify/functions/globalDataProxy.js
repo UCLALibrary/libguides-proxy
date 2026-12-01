@@ -47,7 +47,7 @@ export default async (request) => {
     // Parse the HTML
     const dom = new JSDOM(dataSection2);
     const document2 = dom.window.document;
-    const contentDiv = document2.getElementById('s-lg-content-87041296')
+    const contentDiv = document2.querySelector('[id^="s-lg-content-"]')
     if (contentDiv) {
       const h3Element = contentDiv.querySelector('h3');
       if (h3Element) {
