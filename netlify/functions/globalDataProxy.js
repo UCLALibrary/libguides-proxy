@@ -13,16 +13,16 @@ const globals = {
 };
 export default async (request) => {
   // We have not built a component for this yet for the main library website
-  const globalLibraryAlertBannerApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33325708&map_id=39190263&content_only=0&include_jquery=1&config_id=1729804564421'; 
-  const globalLibraryAlertDismissableBoxApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33464938&map_id=39354139&content_only=0&include_jquery=1&config_id=1729804592797'; 
- 
-  
+  const globalLibraryAlertBannerApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33325708&map_id=39190263&content_only=0&include_jquery=1&config_id=1729804564421';
+  const globalLibraryAlertDismissableBoxApiUrl = 'https://lgapi-us.libapps.com/widgets.php?site_id=705&widget_type=8&output_format=1&widget_embed_type=2&guide_id=1427138&box_id=33464938&map_id=39354139&content_only=0&include_jquery=1&config_id=1729804592797';
+
+
   const CORS_HEADERS = {
     'Access-Control-Allow-Origin': '*', // Allows all origins (you can restrict this to specific domains)
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type'
   };
-  
+
 
   try {
     // Fetch data from external API
@@ -47,7 +47,7 @@ export default async (request) => {
     // Parse the HTML
     const dom = new JSDOM(dataSection2);
     const document2 = dom.window.document;
-    const contentDiv = document2.getElementById('s-lg-content-78601329')
+    const contentDiv = document2.getElementById('s-lg-content-87041296')
     if (contentDiv) {
       const h3Element = contentDiv.querySelector('h3');
       if (h3Element) {
@@ -63,7 +63,7 @@ export default async (request) => {
         // globals.libraryAlert.title = document2.getElementsByTagName('h3')[0].textContent;
         globals.libraryAlert.text = contentAfterH3
       }
-      
+
     }
     console.log(globals)
     // Return the response from the external API
